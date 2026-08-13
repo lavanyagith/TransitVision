@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+joblib
+Flask
+matplotlib
+pyserial
+imbalanced-learn
+streamlit
+requests

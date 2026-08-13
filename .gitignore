@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime outputs
+*.log
+predictions.csv
+predictions_log.csv
+
+# Local secrets
+*.key
+*.pem
+secrets.json
+config.local.*
+
+# Temporary files
+*.tmp
